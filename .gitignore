@@ -1,0 +1,6 @@
+*.class
+bin/
+logs/
+temp/
+work/
+*.log
